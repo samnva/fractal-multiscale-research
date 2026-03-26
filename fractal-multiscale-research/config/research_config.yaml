@@ -1,0 +1,31 @@
+project:
+  name: fractal-multiscale-research
+  seed: 42
+
+data:
+  bar_frequency: 1min
+  symbols: [ES, NQ]
+  timezone: America/New_York
+  start: 2018-01-01
+  end: 2025-12-31
+
+features:
+  short_window: 20
+  medium_window: 60
+  long_window: 240
+  zscore_window: 500
+  trend_threshold: 0.25
+  meanreversion_threshold: 1.0
+  noise_cutoff: 1.5
+
+backtest:
+  fee_bps: 0.5
+  slippage_bps: 1.0
+  annualization: 252
+  walkforward_train_days: 252
+  walkforward_test_days: 63
+
+risk:
+  target_vol: 0.0125
+  max_gross_leverage: 2.0
+  drawdown_brake: 0.08
